@@ -20,4 +20,4 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
-* 2.2.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-jaxrs-providers/2.2.1/jackson-jaxrs-providers-2.2.1.jar]] (03-May-2013)
+* 2.3.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-jaxrs-providers/2.3.3/jackson-jaxrs-providers-2.3.3.jar]] (April-2014)

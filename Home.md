@@ -11,13 +11,12 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 Javadocs:
 
-* [[2.3.x | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.3.0/]]
-* [[2.2.x | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.2.0/]]
+* [[2.4 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.4/]]
+* [[2.3 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.3.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.2.0/]]
 
 ## Downloads
 
-Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
+Usually JAX-RS provider jars are fetched from Maven repositories using your build tool (Maven, Gradle, Ivy). If you want to manually download, check out:
 
-Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
-
-* 2.3.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-jaxrs-providers/2.3.3/jackson-jaxrs-providers-2.3.3.jar]] (April-2014)
+    http://central.maven.org/maven2/com/fasterxml/jackson/jaxrs/

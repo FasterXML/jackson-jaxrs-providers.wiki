@@ -11,6 +11,7 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ### Javadocs
 
+* [[2.8 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.8/]]
 * [[2.7 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.7/]]
 * [[2.6 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.5/]]

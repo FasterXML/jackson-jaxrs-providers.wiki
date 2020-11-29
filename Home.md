@@ -8,6 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs
 
+* [2.12](http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.12/)
 * [2.11](http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.11/)
 * (2.10 javadocs missing)
 * [2.9](http://FasterXML.github.com/jackson-jaxrs-providers/javadoc/2.9/)
@@ -19,4 +20,4 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 Usually JAX-RS provider jars are fetched from Maven repositories using your build tool (Maven, Gradle, Ivy). If you want to manually download, check out:
 
-    http://central.maven.org/maven2/com/fasterxml/jackson/jaxrs/
+    http://repo1.maven.org/maven2/com/fasterxml/jackson/jaxrs/

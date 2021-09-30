@@ -8,6 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs
 
+* [2.13](http://FasterXML.github.io/jackson-jaxrs-providers/javadoc/2.13/)
 * [2.12](http://FasterXML.github.io/jackson-jaxrs-providers/javadoc/2.12/)
 * [2.11](http://FasterXML.github.io/jackson-jaxrs-providers/javadoc/2.11/)
 * (2.10 javadocs missing)
